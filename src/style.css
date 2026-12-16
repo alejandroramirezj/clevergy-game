@@ -1886,3 +1886,18 @@ body.gameboy-mode .gameboy-deck {
     text-align: center;
   }
 }
+
+/* Compact portrait Game Boy controls for narrow viewports (e.g. embedded MFE cards <= 380px) */
+@media (max-width: 380px) {
+  body.gameboy-mode .gameboy-deck { padding: 6px 8px 10px !important; }
+  .gb-controls-area { padding: 4px 0 !important; gap: 4px !important; }
+  .gb-dpad { width: 102px !important; height: 102px !important; }
+  .gb-dpad-center { top: 34px !important; left: 34px !important; width: 34px !important; height: 34px !important; }
+  .gb-up, .gb-down { left: 34px !important; width: 34px !important; height: 34px !important; }
+  .gb-left, .gb-right { top: 34px !important; width: 34px !important; height: 34px !important; }
+  .gb-dpad-btn { font-size: 13px !important; }
+  .gb-action-btn.gb-btn-voice { width: 36px !important; height: 36px !important; font-size: 16px !important; }
+  .gb-btn-group { gap: 10px !important; padding: 6px 10px !important; }
+  .gb-action-btn { width: 48px !important; height: 48px !important; font-size: 24px !important; }
+  .gb-action-label { font-size: 9px !important; }
+}
